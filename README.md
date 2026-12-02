@@ -4,6 +4,17 @@
 
 A support engineer can see invoice INV-104 in the March panel. Finance cannot find it in the March export. They ask whether either team should change the software. You are the incoming maintainer. Prepare an evidence-backed handover another engineer can replay without you.
 
+## How to take this assessment
+
+The assessments are always open, free to enter and self-paced. There is no cap on participants. Choose any one, two or all three tracks on the Rubber Duck program website. You can start with this repository and work on your own schedule. The time estimate is a guide to the work involved. Each submission is assessed against its own edition and starting revision.
+
+1. Choose your track and record the edition. For this Git checkout, run `git rev-parse s01-async-v1` to capture the starting commit.
+2. Run the public starter checks, investigate with Rubber Duck and prepare the work listed below. Keep your report, patch and evidence private during the assessment. The starter repository is public.
+3. Use the private submission field on the program website to send your artifacts or a reviewer-accessible private link. Identify the track, edition and starting commit. A public pull request on the challenge repository is unnecessary.
+4. The reviewer runs independent automated checks and scores the published rubric asynchronously. If anything needs clarification, you can explain it in writing. You can complete the entire assessment without a call or interview.
+
+The **optional $20 UX study** is a separate written activity. Describe what you tried in Rubber Duck, where the UX helped or blocked you, and how you would use it in your work. A documented blocker is valid feedback. Completing this study is independent of taking or passing a challenge.
+
 ## Run the ticket
 
 Use Python 3.10+ and the standard library. Run these commands from this repository's root.
@@ -29,7 +40,11 @@ All invoices and events in the capture are synthetic. Each command runs locally 
 
 Use [HANDOVER.md](HANDOVER.md). Allow **60–90 minutes**. You may attach terminal output in an appendix and use Rubber Duck in your IDE, chat or another available surface. Record one concrete question you asked Rubber Duck, the source evidence it returned and how you checked it yourself. A screenshot is optional. Leave application code untouched. A fixture copy is sufficient for the replay.
 
-Pin the `s01` release commit using `git rev-parse s01`. Submit the report privately to the reviewer; keep the answer key out of the public issue tracker. For your final recommendation identify the business owner who must confirm the reporting contract, one caller affected by changing it, and one question the local replay cannot settle.
+### Private submission checklist
+
+- Completed handover with the edition, starting SHA, file/symbol citations and an independently checked Rubber Duck reference.
+- Original results; your prediction written down before replay; the one-field fixture edit or a private copy; commands and observed results for both months and surfaces.
+- Recommendation naming the business owner who should confirm the reporting contract, one affected caller and one question the local replay cannot settle. Attach terminal output if it helps the next maintainer reproduce your work.
 
 ## Scoring
 
@@ -43,4 +58,8 @@ Pin the `s01` release commit using `git rev-parse s01`. Submit the report privat
 
 Pass at **80/100**, including a correct consumer handoff and a correct replayed prediction. Credential: **Rubber Duck Certified Codebase Analyst**.
 
-The issuer records the edition and exact score. Scores from 90 to 100 receive the designation **with distinction** when all passing criteria are met. Submit the work privately to the designated reviewer.
+## Credential and optional credits
+
+Passing earns this track’s Rubber Duck credential with the edition and exact score. **With distinction** requires at least 90/100 and every passing criterion. You decide whether to share a verified credential.
+
+The program offers two independent grants of product credits. Sharing an earned credential in a disclosed public LinkedIn post qualifies for credits equal to three monthly allowances. Evidence of an accepted contribution to a third-party open-source repository with at least 1,000 GitHub stars, showing how you used Rubber Duck, qualifies for a second three-allowance grant. Submit that proof privately; an extra social post is optional. Each grant can be redeemed once per person across all tracks, for a combined maximum of six monthly credit allowances. See the program rules on the Rubber Duck website for current credit amounts, validity, qualifying evidence and claim instructions.
