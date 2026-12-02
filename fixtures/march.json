@@ -1,0 +1,13 @@
+{
+  "documents": [
+    {"key": "doc_77", "number": "INV-104", "issued_at": "2026-03-31T18:00:00Z", "state": "issued"},
+    {"key": "doc_80", "number": "INV-105", "issued_at": "2026-03-20T07:00:00Z", "state": "void"},
+    {"key": "doc_91", "number": "INV-106", "issued_at": "2026-03-21T11:00:00Z", "state": "issued"}
+  ],
+  "envelopes": [
+    {"id": "m21", "kind": "accounts.posted.v1", "body": {"document": "doc_80", "effective_at": "2026-03-20T07:30:00Z"}},
+    {"id": "m24", "kind": "accounts.posted.v1", "body": {"document": "doc_91", "effective_at": "2026-03-21T11:10:00Z"}},
+    {"id": "m31", "kind": "mail.sent.v1", "body": {"document": "doc_77", "effective_at": "2026-03-31T18:08:00Z"}},
+    {"id": "m35", "kind": "accounts.posted.v1", "body": {"document": "doc_77", "effective_at": "2026-04-01T08:00:00Z"}}
+  ]
+}
