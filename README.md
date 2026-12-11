@@ -19,6 +19,8 @@ The **optional $20 UX study** is a separate written activity. Describe what you 
 
 Use Python 3.10+ and the standard library. Run these commands from this repository's root.
 
+**Windows:** If `python3` opens the Microsoft Store or is unavailable, use `py -3` (or `python` if it points to Python 3.10+) in every Python command, including the fixture replay. Run `py -3 --version` or `python --version` to check your version. For example, run `py -3 -m unittest discover -s tests -v`.
+
 ```sh
 python3 -m unittest discover -s tests -v
 python3 -m billing panel 2026-03
