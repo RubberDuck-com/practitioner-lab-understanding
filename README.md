@@ -18,6 +18,7 @@ The **optional $20 UX study** is a separate written activity. Describe what you 
 ## Run the ticket
 
 Use Python 3.10+ and the standard library. Run these commands from this repository's root.
+On Windows, run `py` or `python` wherever this README says `python3`. Typing `python3` there opens the Microsoft Store prompt instead.
 
 ```sh
 python3 -m unittest discover -s tests -v
