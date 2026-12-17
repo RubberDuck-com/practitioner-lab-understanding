@@ -1,16 +1,18 @@
-from collections.abc import Callable
+from typing import Callable, Dict, List
+
+Handler = Callable[[dict], None]
 
 
 class ReplayBroker:
-    """Replay delivered records from a bounded capture of the billing topic."""
+    """Replay delivered envelopes from a bounded capture of the billing topics, in order."""
 
     def __init__(self) -> None:
-        self.subscribers: dict[str, list[Callable[[dict], None]]] = {}
+        self.subscribers: Dict[str, List[Handler]] = {}
 
-    def subscribe(self, kind: str, callback: Callable[[dict], None]) -> None:
-        self.subscribers.setdefault(kind, []).append(callback)
+    def subscribe(self, topic: str, handler: Handler) -> None:
+        self.subscribers.setdefault(topic, []).append(handler)
 
-    def replay(self, envelopes: list[dict]) -> None:
+    def replay(self, envelopes: List[dict]) -> None:
         for envelope in envelopes:
             for handler in self.subscribers.get(envelope["kind"], []):
                 handler(envelope["body"])

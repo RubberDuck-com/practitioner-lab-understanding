@@ -1,1 +1,1 @@
-"""North Quay billing support workbench."""
+"""North Quay billing support workbench (fictional)."""
