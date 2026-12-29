@@ -6,16 +6,16 @@ Ticket and outcome, in two sentences:
 
 ## Evidence on the investigated revision
 
-| Surface / hop | File and symbol | Record, value or condition | What I verified |
-| --- | --- | --- | --- |
-| Support panel | | | |
-| Export | | | |
-| Broker → consumer(s) | | | |
-| Identity mapping | | | |
-| Month assignment | | | |
-| Alternative and control | | | |
+| Surface / hop | File and symbol | Record, value or condition | What I verified | Rubber Duck receipt |
+| --- | --- | --- | --- | --- |
+| Support panel | | | | |
+| Export | | | | |
+| Broker → consumer(s) | | | | |
+| Identity mapping | | | | |
+| Month assignment | | | | |
+| Alternative and control | | | | |
 
-Rubber Duck question, one reference it returned and the check I ran:
+Rubber Duck question, one reference it returned (with its receipt id) and the check I ran:
 
 ## Predictions and replays
 
