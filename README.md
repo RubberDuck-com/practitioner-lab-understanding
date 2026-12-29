@@ -16,7 +16,8 @@ You cannot pass this challenge without Rubber Duck. The program website automati
 
 **Set up**
 
-- Connect the Rubber Duck MCP server to your coding agent with [Quickstart with MCP](https://docs.rubberduck.com/getting-started/quickstart) (Claude Code, Cursor, Codex, Antigravity or VS Code), or use [Rubber Duck Chat](https://rubberduck.com/chat) on the web with this repository.
+- Connect the Rubber Duck MCP server to your coding agent with [Quickstart with MCP](https://docs.rubberduck.com/getting-started/quickstart) (Claude Code, Cursor, Codex, Antigravity or VS Code).
+- Calls made in Rubber Duck Chat don't count toward the evidence yet; use the Rubber Duck MCP in your coding agent.
 - Use the same Rubber Duck account you will submit with. Calls made with another account don't count.
 - Load this repository at the starting commit, tag `s01-v2` (`79f774dd07aa2167090ae82451147f73aeb9848c`). With the MCP, ask your agent to load it, or call `load_code(repo="RubberDuck-com/practitioner-lab-understanding", commit="79f774dd07aa2167090ae82451147f73aeb9848c")`.
 
@@ -75,7 +76,7 @@ All invoices and events in the capture are synthetic. Each command runs locally 
 
 ## Submit a one-page handover
 
-Use [HANDOVER.md](HANDOVER.md). Allow **60–90 minutes**. You may attach terminal output in an appendix. Use Rubber Duck through the MCP in your coding agent or in Rubber Duck Chat (see [Rubber Duck is required](#rubber-duck-is-required)). Record one concrete question you asked Rubber Duck, the source evidence it returned with its receipt id, and how you checked it yourself. A screenshot is optional and does not replace a receipt id. Leave application code untouched. Fixture copies are sufficient for the replays.
+Use [HANDOVER.md](HANDOVER.md). Allow **60–90 minutes**. You may attach terminal output in an appendix. Use Rubber Duck through the MCP in your coding agent (see [Rubber Duck is required](#rubber-duck-is-required)). Record one concrete question you asked Rubber Duck, the source evidence it returned with its receipt id, and how you checked it yourself. A screenshot is optional and does not replace a receipt id. Leave application code untouched. Fixture copies are sufficient for the replays.
 
 ### Private submission checklist
 
